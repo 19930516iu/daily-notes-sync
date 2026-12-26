@@ -1,10 +1,10 @@
 name = "daily-notes-sync"
 main = "_worker.js"
-compatibility_date = "2024-11-06"
+compatibility_date = "2025-08-10"
+compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "efbf1e72a0e54627956b57e5ced82d49"
-# deploy
