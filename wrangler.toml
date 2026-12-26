@@ -8,3 +8,6 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "efbf1e72a0e54627956b57e5ced82d49"
+
+[observability]
+enabled = true
