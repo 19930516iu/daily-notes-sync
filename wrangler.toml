@@ -1,5 +1,5 @@
 name = "daily-notes-sync"
-main = "index.js"
+main = "_worker.js"
 compatibility_date = "2024-11-06"
 compatibility_flags = []
 workers_dev = true
